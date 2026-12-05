@@ -36,11 +36,7 @@ Ok, disclaimer, I am just hallucinating anyway. It probably works in New England
 
 "Slightly pretentious, performatively authentic, vulnerable, privileged but hide your privilege" vibe
 
-- "I am looking for a safe space for neurodivergence. I am new here, I struggled sometimes with socializing before, but I genuinely want to connect with people!"
-- "I read the news and I am a bit worried about the political climate these days. There seems to be a lot going on and policies that I do not understand. This is the kind of safe place for me, right? I have struggled with rigid systems before and I am just trying to fit in and be kind." (inverse looking for confirmation)
 - "I would go to the Shanghai Foreign bookstore every weekend alone in middle school - 3 subway stations away - begging my parents for some pocket change. It's not the best bookstore but I knew almost every shelf and there is this shelf with Newbery Medals! I liked Louis Lowry, Lois Sachar, Kate Dicamillo, and a lot of other books! I remember when I saw a book on the book shelf in fifth grade and suddenly half an hour later I was reading about an eighth grader Kristy Thomas planning a part-time job!" (Nostalgia hit and "I am one of you")
-- "When I was young, a kid from a village in the provinces came to stay with us for a week. He was a little malnourished, and deeply fascinated with everything we had. That moment was when I understood the systemic challenges and rural economic disparities. Under the rigid system is a real human being sitting next to me being suffocated and how impossible it is to navigate such a system. I decided to volunteer/teach English.... When I was backpacking alone in... I was suddenly short on money. Panicked, a man working in the restaurant kitchen bought me food, and I could never forget the empathy and kindness I received from the working class stranger." (The condescending, patronizing gaze)
-- I am a man and not queer, so I can't play the feminism card, but, "I am deeply alienated by certain environments filled with toxic masculinity - even I feel like this, imagine the sheer exhaustion of someone disadvantaged."
 
 Ok, a dialect requires practice and I am currently low on the hours.
 
