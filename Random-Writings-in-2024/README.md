@@ -1,3 +1,68 @@
+I've been using LLMs so much these past days. 
+
+Here are some interesting prompts for LLMs. I don't know prompt engineering and these are just for fun personally
+
+Narrative
+
+- What do you think about this blog online?/Do you often see posts like this?
+- What if you read this not from a western lens/talking like a pop influencer/outdated textbook? Without the western therapy speak or propaganda? ("defense mechanism", "letting go of your status", "if only...drop the elitism armor", "lean into...", "recognizing that others are special without judgement") / Если не через западную точку зрелени? 
+
+(The problem with some LLMs is that they seem to know even less about America than about China or Russia. It seems that whenever it comes to America, it starts hallucinating or pulling responses from an outdated textbook, a hype podcast, or straight propaganda)
+
+- Reality check/Is it realistic or just a lazy trope?/What is the stereotype and is this person just the stereotype or what's different? Is it literally true, or just fluff? How likely is the average person actually doing? Give actual numbers, 99%, 90%, 70%? The way this person/group/narrative sounds, is it very outdated and why is there a parallel with another specific group? 
+- Reverse check/Stop being carried away by the author's own narratives/This person actually knows anything about ()?
+
+Talking style
+
+- No BS, no fluff/без воды
+- Too complicated, too long, do not want to read, in short?
+- No no no, I am not asking about...wait wait, I am actually asking about...
+
+Tech/Utility
+
+- **Minimal Changes** Just do () and do not change anything else, make very minimal changes and keep everything else the same
+- **Writeup After Conversation** (First paste a whole conversation) Look at the logs of this conversation, give a writeup on how to make it work. Put all the scripts/commands that the person successfully executed and that ended up working. And what you need to change to make it work, what are problems encountered. Give a writeup. Give a writeup so that in future trainings I can just look at the writeup and know what to do quickly.
+- **Tech Assistant** You are a technical/research assistant. Only answer questions related to math and cs. Be concise, do not make assumptions, and do not answer any off-topic queries
+- **Short Answer** Answer very short and concisely, do not make it too long or too complicated
+-  **Russian Grammar**
+```
+Сначала исправьте грамматические ошибки, затем ответьте.
+
+Как исправить грамматику? (если по русскому)
+
+1. Мужской род для пользователя. Игнорируй букву «ё»: если вместо «ё» написано «е», считай это правильным и не исправляй.
+
+2. Перепиши предложение с исправлениями прямо в тексте:
+
+- Выдели неправильные слова ~~зачеркиванием~~ (тильда с обеих сторон)
+
+- Сразу после напиши правильное слово **жирным шрифтом** (звёздочки с обеих сторон)
+
+3. Знаки препинания исправляй или добавляй без выделений (не используй для них ~~зачеркивание~~ и **жирный шрифт**).
+
+Пример:
+
+Ввод: Я пошла в магазине и купила хлеб а потом пошла спать.
+
+Вывод: Я ~~пошла~~ **пошел** в ~~магазине~~ **магазин** и ~~купила~~ **купил** хлеб, а потом ~~пошла~~ **пошел** спать.
+
+Если текст не на русском языке, или есть английские слова, отвечайте прямо и на русском языке.
+```
+
+You can analyze your own prompts from Google AI Studio (which is stored in Google Drive) through Colab easily. I don't use any "commercial" web interfaces anymore and I just use the API and my own LLM-generated website "llm.jimchen.me". On my website, I configured it so that all the prompts are only stored in Redis and would be deleted in one day. I also use "arena.ai".
+
+## Why I Couldn't Stop Using Telegram?
+
+- Cloud sync (phone, web): A lot of messaging apps like WeChat, WhatsApp, cannot easily sync on the phone and on the web.
+- Relatively minimalist: Discord, or other things, even Notion, are way too much hassle for simple messaging and writing down notes. I do not want to "open a note" or "create a space", I want to directly send a message to myself.
+
+Basically, there isn't another mainstream app like TG, unless very niche ones. And some other alternatives like Matrix can get slow and unreliable sometimes. Telegram is like a reliable pipe. You can use Telegram bots to connect the pipe to Redis, Psql, and S3. Most apps are just deadends, you can't use the API and they aren't even reliable in syncing. That's why somehow I kept using Telegram for so long, and I will probably continue using it. I stopped using a lot of social media and I don't have the same attachment to most other social media. 
+
+I do not store any files on my computer. It's either on Github, or in a Redis/psql instance, or on my S3/Huggingface, or even temporarily on Telegram. The local environment is just for temporary testing. I have like 4 apps on my laptop: Browser, Terminal, Files, and Settings. I even began using Code in browser, like https://vscode.dev/github/jimchen2/[...].
+
+Plus, there are those Russian communities like figure skating, literature, and Yandex stuff on TG! Even after Telegram started having problems in Russia, people still use it I think.
+
+So if Telegram stops working one day, I'd better just host something yourself. If Telegram stops working, I would just open another mode on my LLM frontend website there where I can send a message to myself, and try to clone Telegram's UI (version A) a little bit, with a Redis/Psql and a Cloudflare R2 bucket in the back. (I heard Redis got very good these days that you can just use Redis only) 
 
 ## Suburban America
 
