@@ -137,3 +137,11 @@ Well of course, I still need a green card to gain access here. Or I can go look 
 Culture is inherently subjective. It is not universal - it's deeply tied to your personality, your family, and your cultural background. Learning a new language takes thousands of hours and almost nobody I know learned even one unrelated language (if not for immigrating). In fact, many ABCs barely speak Chinese. Are there great classical works, music, and literature in other languages? Yes, but you will never learn and read much of them. There is no way to "systemize" everything because it's inherently subjective. It is likely what you already know that resonates with you the most, and that would decide whether you feel connected to someone instantly or if you want to be cold to them.
 
 The danger is being trapped in a small "information bubble". Even with free Internet without a Chinese firewall, a lot of people speak one language and are trapped in their bubble! For me, I feel like I can go to almost any western developed country if I decide to do it - only the US is a little harder. 
+
+I started at 0-1 from Shanghai. (if you are in my parent's hometown, you start with maybe -10) I reached 2-3 after getting into university. And after spending 5 years in misery and isolation in Hefei, I am reaching 5 here. (maybe 3-4 with beginner taxes) 
+
+0-1 is: You must win a brutal competition just to survive.
+2-3 is: You survived, but there are still a lot of annoying things in your life
+5 is: You are living a normal life, but it might be boring and provincial
+6-8 is: Your life is comfortable and interesting, but your ambitions might be capped (western Europe)
+8-10 is: You are rich, and you are living in the best coastal regions, like New England or California
