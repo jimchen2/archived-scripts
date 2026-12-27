@@ -163,3 +163,69 @@ Now, if you try to fail classes yourself, or you try to become a shut-in "Hikiko
 
 Just forget modern Chinese and leave your trauma behind. Actually, if you believe what they say, you will start hating yourself and start to think that hardwork is meaningless.
 
+
+
+How to invest your money? Some principles for me
+
+- Invest in where you plan to stay in (if you want to stay in California, invest in US stuff)
+- Always let the institution take the downside risk (like using your lab's GPUs, people working for a quant firm or playing on investor money). You always protect your own capital and avoid risks yourself.
+- Always have some instant money like 1000-2000 Dollars in your regular checkings account, even if it's 0%. The bank must be physically located down the street. (you have to spend hours on the phone for an online bank or Fidelity as customer service in the US is terrible, and you might still not get your money back)
+
+Basically I can think of 3 options
+
+- T bills/T notes/Treasury/CD
+- SP 500 Index
+- Real Estates in good zip codes
+
+## Treasury
+
+Note 1: T-notes is not "compounded interest". If it says "5%" for 20 years, it's not compounded 5% every year. You have to worry about reinvestment every year, and you might be stuck with cash while the interest rate crashes. To have compounded interest, you have to buy the STRIPS.
+
+Note 2: Taxes are annoying. If you buy treasury with a low 0.5 coupon, you will be paying like 0.05% taxes and then pay a discount tax at maturity. If you buy treasury with a large 6.0 coupon, you will be paying 0.6% taxes and probably get a positive tax at maturity. If you buy STRIPS, you have to pay a "phantom tax" every year, but no tax at maturity. But the taxes are minimal if your income is low. If your income is high, you have to pay 40% in taxes and you might only get an annual 2-3% in Treasury.
+
+Note 3: About tiny percentages: IBTH/IBTI/IBTJ charges 0.07% management fees. SPAXX is liquid but charges 0.42%, SGOV charges 0.09%, XHLF charges 0.03%. And here's the perfection problem. If you care about to put the money in Fidelity to SGOV (0.3% difference between SGOV 4.2% and SPAXX 3.9%), why not XHLF for 0.06% more? Why don't you just buy longer treasury (put some in 4.7% in 5 years) to get a little more? If you go on Fidelity's secondary bond market, just by clicking on different bonds at different times of the day, there might be a 0.2% difference (4.4% vs 4.6%). And honestly this hurts your brain way more than losing more money in stocks.
+
+Tip: just don't use Fidelity and use your bank's brokerage with DRIP (like JP Morgan Self-Directed) since I only want to buy SGOV and SPYM. It can take up to 10 days just to transfer the money to Fidelity. Also, they can lock you out with no physical branches to walk into.
+
+## What is Inflation Anyway
+
+What actually matters? "General inflation" (bread, shirts, phones) is not relevant.
+
+- Housing in a good zip code
+- Healthcare costs
+- Education/private school costs
+
+The people working and living in these places (California, Shanghai), and the GenX homeowners are your "inflation benchmarks". They can invest in anything you can invest in, and you cannot hope to "beat them" just by investing. 
+
+## Managing Money and Fighting Taxes Might Be A Full-Time Job
+
+It turned out that if you have a high income, your income gets taxed heavily, and your investment gets taxed heavily again. Technically can fight taxes, but these all things seem very marginal and it seems like fighting taxes would be a full-time job. (figuring out Roth, managing real estates, putting money in things that locks up until retirement, claiming something is wrong with your house, selling some stocks to lose money somehow, or only claiming some investments that requires you to move out of the state) How to manage your money when you have a lot of money is completely different compared to when you don't have a lot of money and your salary is low. Anyway, we don't worry as we don't have money!
+
+Note: There's the ETF (SPYM, VOO) vs Mutual Funds (FXAIX, SWPPX). I learned that when the SP 500 index changes, ETFs swap the old stocks without triggering taxes while Mutual Funds might "sell it". Anyway it's very complicated.
+
+## There is No "Forever Safe Investment" Strategy
+
+There are a lot of sale pitches going on. Things like
+
+- SP 500 would go up 10% every year. You can even take a mortgage against it and earn the "difference"!
+- A safe withdrawl rate is 4% a year, you won't lose your capital!
+- Just buy real estates in top cities like London, or diversify your investment
+- Fidelity or Vanguard predict a certain percent for the SP 500 over the next 10 years (did they already predict and know when the next Attention Transformer paper is going to come out?)
+
+All of this is a mirage based on the US winning economically post WW2. This is like connecting the dots looking backward. Everything is just one structural shift away from losing its value. See the
+
+- [Russian Empire Czarist bonds in 1914](https://time.com/archive/6614420/the-bond-that-walks-like-a-bear/) 
+- [The real estate of Japan in 1989](https://time.com/archive/6708559/ill-take-manhattan-and-waikiki/)
+- The Shanghai real estate in the 2010s
+- The Russian "lucky numbers": 1991, 1998, 2008, 2014, 2022
+- And now the US national debt is very high right now, like 40 trillion. 
+
+Note about Real Gold vs "ETF" Gold: I don't get the "Gold ETFs" or a million other random ETFs. Gold is supposed to be something you store physically yourself, designed to withstand absence of the rule of law, instability, and hyperinflation - not an ETF that requires stable internet connection and is vulnerable to some brokerage like Fidelity suspending your account. Random ETFs are for wall street quant firms, not for me. 
+
+Speaking of inheritance, I learned that some people just donate the money away before they pass away. Other people might run a family business or whatever to pass it on to their kids. But wealth is hard to maintain over generations. Eventually, the rains of Castamere fall on the rich and the poor alike.
+
+## Conclusion
+
+- Instant money: Around 2000 Dollars in Checkings (A physical bank down the street)
+- Short-term/mid-term (buffer money for the next 5 years): Put in one Treasury ETF (probably SGOV)
+- The rest of the money: I don't know yet, (maybe SPYM) I'll think of it when I have money
