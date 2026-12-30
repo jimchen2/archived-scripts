@@ -395,3 +395,8 @@ Some other clubs. I want communcation and ease of social integration.
 - Film Appreciation Forum: https://www.instagram.com/uarkfaf/
 
 Time has finally come for me to go to the US, but the disillusionment probably won't end there either. In the absolute worst sceanrio, I can go to Canada, get a citizenship, and go back to the US again.
+
+
+When you stop getting a red star on your head for studying something, you are not sure if you want to study it anymore. When you start to deconstruct the literature you read and criticize the institutions, and you don't have a new set of values and a moral compass to replace it, you feel nihilistic. When you look at other people and you realize most people are passively falling into short videos and forums, and this also doesn't seem to be what I want to be doing. During your teenage rebellion years, you were reactionary - thinking about becoming independent and running away from your parents and school. Now you finally graduated, and between different professions, different cities, and different goals, which one should you be working towards? It's not until your early 20s that these questions hit you like a train. 
+
+And also it seems like time is no longer infinite. Back then it seemed that you can change your major, fail a class, go on an exchange program, go somewhere to backpack for several months, and be completely fine. Now, choosing a city and working a first job take another several years. Every choice seems to come with greater responsibilities.
