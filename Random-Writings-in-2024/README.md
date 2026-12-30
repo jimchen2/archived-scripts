@@ -406,3 +406,26 @@ The whole competition pipeline is basically an entry ticket to a US tech/quant j
 All the competitions were just means to an end. They do not grant you money, attention, or power/connections directly. You can't eat artificial "prestige". (To be fair, USTC did give me some connections, but you will have them regardless of your GPA or how hard you work)
 
 (Research right now is also similar to that if you aren't in big tech companies. A professor at a top university, which is extremely difficult and rare, still doesn't earn much money without commercializing their research. The wealthiest researchers cofounded a company. You should just get the entry ticket.)
+
+
+In China they play a very complicated social game. To thrive in China, you need to have shrewdness, interpersonal maneuvering, saving face for others, and constant calculation of the people around you in the room. People are constantly running complicated Calculus with 99 layers of iterations in their heads. I am a complete idiot in this game. By the way, unlike "EGE" or "SAT", you need this shrewdness for the Chinese subject in Gaokao. (Which I scored lower than 90 out of 150)
+
+So I was born in this cult - that's how much of my teen went away. One endless grind lead to another without giving me happiness (big city, belonging, love). Now that even when I defected and ran away to the US, I still don't have my own money and have to start from zero. Well, I am still in the same situation.
+
+1. Since I am too proud to admit that I am doing this utilitarian, unglamorous grind, I simply retreat into melancholic Russian aesthetics and confuse everybody else and myself, so that nobody knows what I am doing. 2. I lack a sense of belonging and love. I was always in peripheral places. As mentioned before, if I don't relate to the local culture (provincial China, American south) and it doesn't feel superior, I am very bad at fitting in and flattering people. I would want to try hard to assimilate in a prestigious coastal suburb in Connecticut or the Bay Area. Work harder, we still got a long way to go!
+3. I would spend the money if I am to earn money later. 
+4. Working in tech and earning money is my own game. Hating suffering is not the same as wanting to relax and give up your ambitions. If I am to play it, I would still try my best (just never becoming like a mid-manager for the sake of it). I still do like winning, I just want the win to actually mean something.
+
+If I have money, I want to spend it instead of hoarding everything. The whole point of earning money is to buy back your freedom and happiness. 
+
+I was used to very black and white thinking. So it's like, when I like something, I would ignore everything else, go all out and push it to the limit. However, life isn't optimizing just one thing - like, sacrificing your personal life for more than a decade actually hurts. You want to find a balance in your life.
+
+Also, if suffering becomes your religion, you end up like my parents. (note, this is not actually earning more money) You don't care about your personal enjoyment (which is "sin"). You become highly precarious and paranoid. And worse off, you become a hypocritic Chinese rent-seeker yourself, while pushing your kid to grind endlessly. Well, I was born into this cult, and I kept having conflicts with it, and I finally got away from it! In fact, the most loyal followers of suffering in China don't end up earning much money. They optimized themselves into obedient prisoners, like my nefarious high school. They become pitiful, lousy, selfish creatures.
+
+Anyway, learning English took me like 7 years from 2016-2022. And after I became fluent in English, my Chinese immediately began to decay.
+
+I had been learning Russian more or less since 2023 (and I was learning Russian from English), but after 3 years I still couldn't get the grammar right without a grammar correction tool. 
+
+And I used to think watching videos with subtitles/dubbing or reading translations means you are lacking effort and getting a dumbed-down version of something. Well now, no need for perfectionism or snobbism. You can absolutely appreciate things in the languages you don't understand.
+
+So for example, maybe you cannot appreciate the towering genius of Tagore in Bengali or the deep philosophy of Rumi in the original Persian, very unfortunately! (Even though I really like "The Last Poem" song from one of my favorite Soviet Romeo and Juliet movie, which is originally written by Tagore) You can't collect all the different interesting souls on this planet, whether it's in Tatarstan, the Caucasus, or the Middle East.
