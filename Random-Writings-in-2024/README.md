@@ -244,3 +244,83 @@ Speaking of inheritance, I learned that some people just donate the money away b
 I literally found some Darya Dontsova books in Fayetteville Public Library. I first thought I would not find any Russian books in the US. Well, I couldn't find any Russian books in the USTC library or in Pudong library, except some very old 50s books dumped on USTC Science Island, which you can't borrow. So Chinese universities actually had very terrible resources! (in terms of niche stuff and idiosyncratic desires)
 
 Then I learned about the Interlibrary Loan of the school library and you can borrow every Russian or Ukrainian book you want, even from Arkansas! I was like, previously I thought I had to buy everything on eBay. Oh, I am so overjoyed for the resources here!
+
+
+如果钱不能让你获得享受，获得自由，获得一些特权（在花掉这些钱的过程中），获得优越感，那赚钱也就毫无意义了，人就没有动力了。钱的目的就是用来享受的，而不是用来囤积的。这一点，和长辈们一代完全不同！钱又不能吃。花开堪折直须折，莫待无花空折枝。
+
+钱才是最重要的。没有属于你自己的钱，就是刀俎下的鱼肉。目标很俗气，美国绿卡，赚钱，个人享受，和好的zip code。
+
+下次回国大概率是好几年后了，要是赚了钱，必须要动用一波“钞能力”，住五星级酒店，高铁再也不坐经济舱了。
+
+Ok, my Chinese is too rusty and my English is much better. I better stop writing in Chinese anymore. 明明是大陸過來的，中文已經說不利索了。這以後大概率家裡也是不會說中文了，肯定也是不會說中文爲主了。反正不喜歡簡化字！討厭的語文老師！垃圾語文老師，王八蛋老師，趕緊別煩我！中文就留著文言文和家人吧。大概率以後要麼說英語，要麼說俄語。唉，其實早就破釜沉舟了，退路都變成俄語了。
+
+不寫不知道，一寫，中文嚇一跳。反正還是把中文輸入法刪掉吧。Without actually trying to write in Chinese, I didn't know how much my Chinese declined. And I struggle to even form a coherent sentence right now in modern Chinese. It's a mix of my early rote memorization of classical Chinese/Chinese textbooks, Internet slang from many years ago, and English sentence structures now. 以後寫中文，讓AI潤色一下吧。Anyway, let's uninstall the Chinese input method now. Even traditional Chinese is not going to save me.
+
+
+老實人經常吃虧，缺乏油滑的算計，喜歡較真。不喜歡胡攪蠻纏，不善於應對。但同時老實人也可能經常受到別人幫助和信任。老實人經常吃虧，缺乏油滑的算計，喜歡較真。不喜歡胡攪蠻纏，不善於應對。但同時老實人也可能經常受到別人幫助和信任。而自律，較真，性格軸在另一面又是本錢，決定了一個人認定一個目標就非常的固執，可以沉得下心長期堅持。而自律，較真，性格軸在另一面又是本錢，決定了一個人認定一個目標就非常的固執，可以沉得下心長期堅持。
+
+同樣的，試圖用“讀書積累”，來緩解內心的空虛，也是徒勞的。讀書是手段，而不是目的。無窮無盡的讀書作為主要目標，作為衡量自己的標準，並沒有什麼意義了，只會變成掉書袋。
+
+但是從另一面看來，每個人都會對自己沒有做出的選擇，對自己匱乏的事情，產生非常嚴重的需求的！就比如説，我對青春，對享樂啊，對國際學校啊，之類的，這種情感。人缺什麽，就想要什麽。而我對國內，也是確實經歷過怯魅的。不能只往上比較 - 適當的要看到自己想要的東西，其實要放過自己！總之，適當放過自己。反正我肯定是令人羡慕的精英！
+
+人生的財富，在於青少年時期無憂無慮的享樂，在於大學和研究生階段打基礎的學習，和大城市裡繁華的生活，在於壯年時期在社會立足，物質財富，和家庭，在於不惑之年的積累，成熟，和創業。失去了美好的青春，就是失去了一大筆財富，就是「窮」。勸君惜取少年時。你之所以覺得空虛，感覺沒有意義，是根本需求並沒有得到滿足，轉過來的情緒宣洩。青春裡沒有戀愛，沒有到海灘度過暑假，沒有無憂無慮的時間，這種損失，繼續貶低讀書，痛罵學歷沒有意義，不能補回來。你感受到不爽了，宇宙並不會給你“補回來”。而25歲後面的主要事情，就變成了賺錢，組建家庭和生孩子。沒有孩子和溫暖的家庭，也會失去一大筆財富的！
+
+你在美國，不需要在初中，高中裏面透支精力。只不過我一開始的物質條件還算好，自以爲「我和美國中產出身差不多，我和去國際學校的孩子一樣」的幻覺，導致心裏更加不平衡了！總之，和美國的差距還是很大的。Even a normal middle-class American has a much happier life (a house, cars, kids, and suburban life) than people at the top in East Asia. 
+
+早期的光環和挫折，看起來大起大落，時而被命運眷顧，時而自己也會摔得很慘。時而此，時而彼，實際上多是海市蜃樓。初中被騙了一次，是對方的錯。現在已經超過10年了！還要一眼看不到頭，在這裏待上好幾年。是個人，正常的直覺也會告訴你出問題了！不僅肉沒吃上，還挨了一輩子打。
+
+美國的評價體系，明顯對我更加友善。國內的評價體系裏，我可是完蛋的。不光光是美國資源多，中國資源少這個問題。俄國的評價體系我還不知道。很多缺點，中文就會放大！在英語裡面，反而保護了我的缺點！不是我“不懂規矩”。其實，我非常守規矩的一個孩子。問題是，中文的潛規矩，根本就算不上規矩！總之，這種我還是來不了。不同評價標準，非常的不同！
+
+It's not just you that feels inadequate about your life. There is a widespread identity crisis among ABCs where they don't speak much Chinese and feel disconnected from their roots. As for upper-middle-class Shanghai kids who went to International schools and US universities, there might also be a sentiment that their happy life is too dependent on their parents' wealth. And for a lot of people who are just upper-middle like me and aren't "rich", they couldn't get high-paying jobs later.
+
+Everyone envies someone else's life experiences, but it's still not "everyone is the same", which is nihilistic. Some people stuck in a dead-end job, and those who didn't have choices usually only get pity. So it's kind of cruel for them. Anyway, don't get stuck in isolation or browse forums where people amplify their grievances. Try to always spend some time socializing. While we could have better options, my past experiences were definitely not "completely meaningless" though. And we got out of China just in time.
+
+By the way, stop telling those terrible humblebrag jokes in the US like, "I didn't study calculus back in my university", "I am genuinely struggling with everything and I was always bottom of the class in school", "You seem to be playing everyday and enjoying your life, so you must be very rich and an effortless genius in everything.", "Actually, you don't have to work hard like me, I heard someone's parents bribed someone to get ahead." That doesn't work and it is sometimes offensive. You can troll someone, but please don't weaponize your cynicism and grievances at them.
+
+As for "you are always lazy and disobedient" brainwashing, this is already in the territory of emotional abuse, like sadists in a reeducation camp. In fact, I am actually extremely hardworking, and most of what I achieved so far is the product of self-discipline and relentless grinding.
+
+Anyway, just feel free to spend a little more of their subsidies - you already gave them more than enough to brag about. My parents are like a walking embarrassment right now. (Though of course, they are still your ultimate safety net. The world is cold and indifferent, and there are very few things that come unconditionally. So don't go absolute and cherish what you have) 
+
+Besides the daily lab grinding and basic socializing/walking, almost everything else is online now. 
+
+Before we actually try to find an easy solution, perhaps there really isn't any easy way out for now. 
+
+When your confidence, trust in the system, and sense of security all completely broke, it usually takes a lot of time to recover - long after you finally passed the remaining exams. All the gaslighting before, all the feeling of being trapped, all the previous occasions where it crossed your personal boundaries, all the lost of control, you didn't deserve it. And you start to turn a little bitter. You want to find a scapegoat. Did your parents deceive you? Was it all because of China? Do you blame it on the people around you? And blaming it on people doesn't work anymore. (But obviously there is still no good feelings about China)
+
+During the burnout, you are high on adrenaline and you have a clear sense of purpose. After the burnout, that's when all the exhaustion finally hits you hard. (and in my case, it also came with adulting challenges) 
+
+There was a time in 2016-2022 when I was genuinely fascinated and obsessed with the white middle class America. I read hundreds of English books while in China, far more than Chinese books. When I was in 6th or 7th grade, Barnes & Noble or local bookshops were my favorite place. Meanwhile I never quite liked Chinese novels.Then when I went to California for an exchange year, and I tried to go to Barnes & Noble in Emeryville, and all the YA books suddenly became very boring. The glow was partly rose-tinted glasses from the start - it's about your escapism and your effort of running towards it. Basically I outgrew YA books and not anywhere in the US is a paradise. But it's also not just a mirage either, the wealth, personal freedom, and prestige are very real, if you are in a good zip code. The good American suburbs are very appealing, and they are much better than China. 
+
+
+Media is about advertisement, propaganda, and narratives. Media is about resonating with other people and capturing their grievances. (Ok, just some useless textbook bluff) Media is global and everywhere and you should be in it. 
+
+As for this blog, it's mostly just for myself.
+
+When I was in China, BookTok could be a very good niche to tap into back then. Except I didn't have a smartphone and I didn't bypass the firewall until 2022 when I was already in college. And I quickly lost interest in English YA books after that. You have to actually care about something to start a channel about it.
+
+I could've posted about Shanghai, but I am not in Shanghai right now. I was too burned out back in Shanghai. And I want to make it in long-form YouTube videos, but long-form YouTube is harder to break into and I don't scroll English TikTok now. 
+
+The Chinese Internet moved way too fast and I also don't care about it now. I had a WeChat blog with around 100-200 followers, a lot of them my classmates and their parents, but I posted mostly in English. (that's a dead-end because nobody actually read my English blogs back then. English fluency was just social currency in social circles in Shanghai. And you're not even supposed to be too westernized or something - you are supposed to pretend to post in English and play along smoothly in the superficial domestic status game. But I took it literally and meant exactly what I was writing, ok, so here we are.)
+
+I haven't planned starting an English channel yet. Gaming channels and kids' cartoons get a lot of views but I'm not into either of them. I haven't thought of an angle yet - I'm currently only into Russian. Basically I am not a professional influencer, and I don't want to do it like a full-time job with daily tasks. You are just doing what comes to you lately and occasionally search for some angle on social media.
+
+When you are constantly exiled to random places, feeling invisible and unable to relate to other people (add to that the fact that I cut off my home culture and how my parents are not spending their money for my enjoyment), the constant anxiety literally make you crave for attention and visibility. 
+
+In books such as "Dream of the Red Chamber" - every sentence, every gesture, or where people sit - everything has 10 layers of meanings. I mean, literally, every single, nitty-gritty detail out there. You don't need to manipulate other people, but know your leverage and protect your interest. Never let anyone take the moral high ground. 
+
+
+我之前只有过别人看着我破防羡慕我的份，每个阶段都是！现在你们也赶紧看着我，羡慕羡慕一下吧！现实中得不到​​这种感觉。老實人的下場，總是很可氣又很荒誕可笑，每個階段總是吃虧。其实早在上初中的时候，这种不平衡感就有了。我去市北初级中学的时候，本能的反对高压式教学，学校里老师们的说教，和各种毫无意义的科目。只是当时我非常的顺从，自己并没有什么叛逆，让干什么，就干什么。我是一个非常听话，自律，老实的孩子。然后当时有一种幻觉叫做「只要你撑住4年，你就能享乐了」。啊，真是气死我了！小时候听到那些毒鸡汤。当时其实我也不知道，只是老老实实的努力拼竞赛。美国的好社区比美国的普通人强，美国的普通人比上海人，活得爽得多。上海的普通人，又比内地人强很多。
+高中进入国内高中，没有直接去IB，一半也是我自己没有主意。可以说是年纪小，被周围人和疫情影响比较多，自己也一直在动摇。已经非常缺乏正向回馈了。当时已经快要没有动力了。
+
+以后要么说英语，要么说俄语，反正得是英语流利的！唉，担心都是多余的，只是我现在确实不想融入这种集体罢了。我连表演的兴趣都没有。现在一直没谈过，亏了就是亏了，那可不要到婚后，自我膨胀了想寻找补偿，再被外面的诱惑算计了。感觉就出问题了，当然不可能配合咯。
+但当时仍是选择稳定的折中方案。表面上看光环很多，但是真的快受不了，合肥也很无聊，加上正好赶上封控，同学也说不到一起去，活得很憋屈。之前就一直在搞数学竞赛，加上现在这种苦行僧一样的日子，什么时候熬到头才能享受一下！数学竞赛不能吃，学历不能吃。反而是你没崩溃，没有早早走国际路线，实际上过得很痛苦。当时就该转学的，但中科大别的同学普遍出身很一般，包袱很重，这种转学的想法是根本没有的。后来大二上就面临封控成绩开始下滑，但还是申请到了伯克利的交换。然后就彻底崩溃了！然后人才坚定的要出国，逃出去。
+
+
+"My soul remains deeply rooted in the Central Plains of China. It has a profound literature tradition tracing back 2000 years - poems as old as the time of ancient greek that I can still recite today. I hope to carry on the incredible work ethic of humble farmers and ancient scholars! Part of my roots traces back to the rugged mountains of Gansu. It was part of the silk road - a fusion of Chinese and West Asian culture for hundreds of years. The sheer resilience of my grandparents' generation deeply inspired my journey!" 
+
+看看我，被困這麼多年，在小地方沒事可幹。先是6,7年學英語，這大概又要6,7年學俄語。且不說是不是真愛，確實無聊啊，演和不演沒啥區別。就甭说了，恁就算了吧。正常的直覺也會告訴你出問題了
+人生很多時候，不能僅僅用一種理論來解釋，不能僅僅歸因於一個人，一件事。往往不同人站在不同立場，每個劇本都有點道理，但是單獨拿出來說，在現實中都有點片面或虛無。一個人缺什麽，而且感到痛苦了，它們就對什麽有執念。我不缺錢，不缺智商底氣，不缺見識，闖蕩能力和語言能力，不缺執行力和自驅力。我缺乏精神上的安全感，歸屬感，和親密關係。有些別的東西我也缺，但並不計較，例如語文能力，比如對面子，對光環的執念，已經沒有了。
+
+別人，也可以這樣看一看。它們(gender neutral)缺什麽？一方面，是真的在意的 - 其實就是說一個人在意而且缺乏的東西。是缺錢？那就會對錢特別敏感，不敢花。是覺得自己缺智商底氣？可能平時沒什麽底氣，平時喜歡裝之類的。是眼界不足，來到大城市的人？可能也有一些顧慮吧。是缺英語？是缺安全感？總之，精準把控一個人。或某些表現，如説，白左，不缺錢，不缺安全感，但是很可能因爲缺了某樣東西，心裏空的荒。反正缺少的這種自己非常在意的東西，往往是人小時候的印記啊。往往可以影響一輩子。
+
+清醒靈活，信息靈通。還有就是處理好人際關係。這比努力重要得多。後面的路還很長（暫時即使不特別努力，也要保住基本盤）。到现在都没谈过恋爱。全都为了以后能赚钱留在美国了。全都是为了减少现金流出了。好歹也有个人，有个家，男的有奔头吗。人在美国，看见周围这些又不勤奋又不聪明的美国人，真的破防了！
