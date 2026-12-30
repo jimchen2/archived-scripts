@@ -324,3 +324,72 @@ In books such as "Dream of the Red Chamber" - every sentence, every gesture, or 
 別人，也可以這樣看一看。它們(gender neutral)缺什麽？一方面，是真的在意的 - 其實就是說一個人在意而且缺乏的東西。是缺錢？那就會對錢特別敏感，不敢花。是覺得自己缺智商底氣？可能平時沒什麽底氣，平時喜歡裝之類的。是眼界不足，來到大城市的人？可能也有一些顧慮吧。是缺英語？是缺安全感？總之，精準把控一個人。或某些表現，如説，白左，不缺錢，不缺安全感，但是很可能因爲缺了某樣東西，心裏空的荒。反正缺少的這種自己非常在意的東西，往往是人小時候的印記啊。往往可以影響一輩子。
 
 清醒靈活，信息靈通。還有就是處理好人際關係。這比努力重要得多。後面的路還很長（暫時即使不特別努力，也要保住基本盤）。到现在都没谈过恋爱。全都为了以后能赚钱留在美国了。全都是为了减少现金流出了。好歹也有个人，有个家，男的有奔头吗。人在美国，看见周围这些又不勤奋又不聪明的美国人，真的破防了！
+
+
+
+Once I graduate, suddenly I began to have a more objective view of my university. Even when I was refusing to do the coursework, USTC did not expel me, demand the micromanagement and suffocating pressure. Despite being lonely, I was still learning Russian, spending half a day on western social media, constantly walking and cycling around Hefei, photographing the sunset, exploring tech, and writing existential blogs. Having the free time to be cynical and romantic, and write tens of thousands of words sprawling journals in a foreign language ranting about how much the environment sucks is a privilege, and I must thank my university for letting me afford this "luxury good".
+
+Also, I've only known China through the lens of my terrible high school and USTC, where I experienced burnout and I was always single. In fact, Shanghai is not that monolithic and the reasons for leaving are deeply personal. Maybe there are certain environments that aren't that toxic for me. During my childhood I did not feel this much hatred or have this strong urge to escape.
+
+### How I Failed in Socializing at Cal
+
+Recalling some socializing experiences in Cal. I was 17 by then.
+
+I quickly joined the Discord student hub, I posted on Reddit about being excited to be there, and I joined the Chinese student WeChat group.
+
+However, I walked straight into 2 massive problems. When I first went to Cal, I still had to do take finals in China remotely (thanks to the covid policies back home postponing finals till February). Also, I was in concurrent enrollment, which means you are placed in the lowest priority for course selection, and EECS makes it worse. You can only be sure of what classes you are taking at around the third week.
+
+I went to a business club or something, the first time people met in a large building. And when I went in there it was insanely loud and everyone was talking to everyone, like, 200 people in that building. So I left.
+
+Then I went to a running club. Even the cal running club was very fast and I couldn't keep up, they do 65-70 second laps for several laps.
+
+Then I went to OCF, OCF is more chill and probably the only tech club without any barriers, and people are actually passionate, but there isn't anything to talk to if you don't have a tech problem they can help you with.
+
+Then there's a stat club, I went for a coffee chat with a member. They say they teach full-stack. They need 2 rounds of interviews. I was like, ok, bye.
+
+There's a hiking club. I went there but it was some guys walking on a rope between trees in the first meeting. I exchanged Instagram with someone, but I don't think people care. So I left.
+
+Then I went somewhere at night in north Berkeley, and it was another kind of meetup or something. It was so dark there. Finally I arrived and found some people but the foods were gone and they were leaving.
+
+I went to the YA and creative writing decal. It's really cool, but I couldn't sign up for the class for 3 weeks and ultimately left. And before I failed I heavily prioritized CS. I should have stayed longer to hang around though.
+
+I had a partner for the AI course, he came to my apartment and we worked on the first project together, but I ended up dropping the course.
+
+Then the remote finals hit (actually I did ok in the finals compared to the failures later), my energy crashed, and I genuinely got lost in a big school. And I was also under heavy pressure to grind CS. And obviously I didn't want to hang out with Chinese students on WeChat. And I never had the energy during the year.
+
+In the second semester I only went to the ML club introduction, and, as expected, they rejected me. I enrolled in 4 courses well beyond my capacity. And I was walking around a lot, taking the Bart to a station like Fremont, Emeryville, Lamorinda, then walking for 1-2 hours around, and taking the bart back. Or I ran down the city to the shore and Albany a lot, since it's downhill, and just running there and back. I had a lot of lonely coffee or cookies in Moffitt, not the place to strike up any conversation with strangers. You go in and everywhere there's a person with a laptop.
+
+I even went to the Berkeley high school several times. I was the same age 17-18 back then. Once they were playing a basketball game and people were cheering, and I sat there among students. Once or twice they played soccer. I went there once in the morning and I stayed half a day mostly wandering around the campus and in the library. But I didn't talk to anyone though.
+
+I lived in shared bedroom house with 5 housemates at the start. One roommate, female, with her boyfriend most of the time, just "polite hi". Another roommate, male, stuck in his room gaming and I don't know if he ever goes out. Another roommate, female, from UK, working in Lawrence labs, always with her mom and very closed. Another roommate, male, seen once like in half a year. Then at the second semester I lived in a studio at north Berkeley.
+
+I spent a lot of time at Moffitt and in the "main stacks" bunker.
+
+But ultimately I was already taking 3 to 4 upper div math/cs courses with almost no foundation every semester. My goal last time was not social integration - it was explicitly to study as much CS courses as possible and to prepare for research. I did feel the consequences of neglecting mental health and socializing. I am grateful for the exchange oppurtunity, and looking back, I am very proud of my academic achievements in Berkeley.
+
+### Clubs
+
+I want to be chill, and I want the people in the clubs to be relatable.
+
+- Creative Writing: https://hogsync.uark.edu/cwc/home/ (No Instagram)
+- Main Hill Media: https://www.instagram.com/mainhillmedia/
+- UATV: https://www.instagram.com/uatvnews/
+
+A lot of interesting student associations, but please no CSSA
+
+- Eurasian Club: https://www.instagram.com/uark_russian/
+- Mexican-American Student Association: https://www.instagram.com/uark_mxsa/
+- Central American Student Alliance: https://www.instagram.com/uarkcasa/
+
+There is a "The Movement Company" on Instagram, but it seems very professional and not chill, the other dance clubs seem chill.
+
+- Swing Dance: https://www.instagram.com/uarkswing/
+- Ballroom Dance Club: https://www.instagram.com/uofaballroom/
+- Hilltop Country Dance Club: https://www.instagram.com/hilltop.twosteppers/
+
+Some other clubs. I want communcation and ease of social integration.
+
+- Book Club: https://www.instagram.com/razorbookclub/
+- Bridge at Arkansas: https://www.instagram.com/bridgearkansas/
+- Mental Health Awareness Organization: https://www.instagram.com/_mhao_uark/
+- Film Appreciation Forum: https://www.instagram.com/uarkfaf/
