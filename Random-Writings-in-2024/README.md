@@ -393,3 +393,5 @@ Some other clubs. I want communcation and ease of social integration.
 - Bridge at Arkansas: https://www.instagram.com/bridgearkansas/
 - Mental Health Awareness Organization: https://www.instagram.com/_mhao_uark/
 - Film Appreciation Forum: https://www.instagram.com/uarkfaf/
+
+Time has finally come for me to go to the US, but the disillusionment probably won't end there either. In the absolute worst sceanrio, I can go to Canada, get a citizenship, and go back to the US again.
